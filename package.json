@@ -1,0 +1,17 @@
+{
+  "name": "edusphere-ph",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Philippine Enterprise Academic Intelligence Platform",
+  "scripts": {
+    "build": "pnpm -r build",
+    "test": "pnpm -r test",
+    "lint": "pnpm -r lint",
+    "dev": "pnpm -r dev"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.5",
+    "eslint": "^8.57.0",
+    "prettier": "^3.2.5"
+  }
+}

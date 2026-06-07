@@ -1,0 +1,6 @@
+{
+  "name": "@edusphere/database",
+  "version": "1.0.0",
+  "private": true,
+  "description": "EduSphere PH Database Schema and Migrations"
+}
